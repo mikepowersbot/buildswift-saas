@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 export function Navbar() {
   return (
@@ -21,7 +22,8 @@ export function Navbar() {
           </a>
         </div>
 
-        <div className="flex items-center space-x-4">
+        <div className="flex items-center space-x-2">
+          <ThemeToggle />
           <Button variant="ghost" size="sm" className="hidden md:inline-flex">
             Sign In
           </Button>
